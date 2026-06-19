@@ -1,0 +1,35 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(140, 25, 37);
+    padding: 20px;
+}
+ 
+.container{
+    max-width: 450px;
+    background-color: #965757;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+ 
+#notaInput{
+    width: 100px;
+    padding: 5px;
+}
+ 
+.btn{
+    background-color: #584659;
+    color: #fff;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+ 
+#resultado{
+    margin-top: 10px;
+    padding: 5px;
+    background-color: #e9ecef;
+    border-left: 5px solid #ff009d;
+    white-space: pre-line;
+}
